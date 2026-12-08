@@ -1,0 +1,13 @@
+# EyeVox requirements
+# Install with: pip install -r requirements.txt
+
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+numpy>=1.24.0
+scipy>=1.11.0
+sounddevice>=0.4.6
+wavio>=0.0.8
+SpeechRecognition>=3.10.0
+pyautogui>=0.9.54
+# dlib is only needed for gaze_controller.py (alternative implementation)
+# dlib installation requires cmake: pip install cmake, then pip install dlib
